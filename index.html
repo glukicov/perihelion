@@ -12,12 +12,12 @@
 <meta name="theme-color" content="#11315e">
 <meta name="format-detection" content="telephone=no">
 <title>Perihelion — a one-tap comet game</title>
-<meta name="description" content="A one-tap casual arcade game. Your comet circles Sol; tap to catch the next star before it burns out. Play in your browser. Coming soon to the App Store.">
+<meta name="description" content="A one-tap casual arcade game. Your comet circles Sol; tap to catch the next star before it burns out. Play in your browser, or download it on the App Store.">
 <link rel="canonical" href="https://glukicov.github.io/perihelion/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Perihelion">
 <meta property="og:title" content="Perihelion — a one-tap comet game">
-<meta property="og:description" content="A comet circles Sol. Tap to catch the next star before it burns out. Play in your browser. Coming soon to the App Store.">
+<meta property="og:description" content="A comet circles Sol. Tap to catch the next star before it burns out. Play in your browser, or download it on the App Store.">
 <meta property="og:url" content="https://glukicov.github.io/perihelion/">
 <meta property="og:image" content="https://glukicov.github.io/perihelion/docs/images/og.png">
 <meta property="og:image:width" content="1200">
@@ -25,7 +25,7 @@
 <meta property="og:image:alt" content="Perihelion app icon, a gold comet circling a star on a blue chart, beside the words Perihelion and Play in your browser.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Perihelion — a one-tap comet game">
-<meta name="twitter:description" content="A comet circles Sol. Tap to catch the next star before it burns out. Play in your browser. Coming soon to the App Store.">
+<meta name="twitter:description" content="A comet circles Sol. Tap to catch the next star before it burns out. Play in your browser, or download it on the App Store.">
 <meta name="twitter:image" content="https://glukicov.github.io/perihelion/docs/images/og.png">
 <meta name="twitter:image:alt" content="Perihelion app icon, a gold comet circling a star on a blue chart, beside the words Perihelion and Play in your browser.">
 <link rel="icon" href="docs/images/favicon-32.png" type="image/png" sizes="32x32">
@@ -371,11 +371,21 @@ h1 {
   align-items: center;
   padding: 48px 0 36px;
 }
-.store img {
+.store > img {
   width: 96px;
   height: 96px;
   border-radius: 22%;
   box-shadow: 0 10px 28px rgba(4, 9, 20, 0.45);
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+}
+.badge img {
+  display: block;
+  height: 40px;
+  width: auto;
 }
 .store h2 { max-width: 16em; text-wrap: balance; }
 .store .aside { margin-top: 10px; }
@@ -471,6 +481,7 @@ footer nav a {
         <p class="aside">A comet circles Sol. The stars are real, in order of brightness, drawn as a cyanotype chart.</p>
         <div class="actions">
           <a class="play" href="web/perihelion-2d.html"><span class="dot" aria-hidden="true"></span>Play in your browser</a>
+          <p class="also"><a href="https://apps.apple.com/app/perihelion/id6833518858">Download on the App Store</a></p>
           <p class="also"><a href="web/perihelion-3d.html">Play the 3D version</a></p>
         </div>
       </div>
@@ -556,11 +567,12 @@ footer nav a {
       <section class="store" aria-labelledby="store-title">
         <img src="docs/images/app-icon.png" width="96" height="96" alt="Perihelion app icon: a gold comet on a dashed orbit around a star, on a blue chart.">
         <div>
-          <p class="eyebrow">In review</p>
-          <h2 id="store-title">Coming soon to the App Store</h2>
-          <p class="aside">The iPhone game is in review. Until then, the browser version plays the same rules.</p>
+          <p class="eyebrow">On the App Store</p>
+          <h2 id="store-title">Now on the App Store</h2>
+          <p class="aside">The iPhone game is available now. The browser version plays the same rules.</p>
           <div class="actions">
-            <a class="play" href="web/perihelion-2d.html"><span class="dot" aria-hidden="true"></span>Play in your browser</a>
+            <a class="badge" href="https://apps.apple.com/app/perihelion/id6833518858"><img src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" width="120" height="40"></a>
+            <p class="also"><a href="web/perihelion-2d.html">Play in your browser</a></p>
           </div>
         </div>
       </section>
