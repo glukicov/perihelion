@@ -11,6 +11,8 @@
 [![Play in your browser](https://img.shields.io/badge/play-in%20your%20browser-f4c95d)](https://glukicov.github.io/perihelion/web/perihelion-2d.html)
 [![3D version](https://img.shields.io/badge/play-3D%20version-a9dcff)](https://glukicov.github.io/perihelion/web/perihelion-3d.html)
 
+<a href="https://apps.apple.com/app/perihelion/id6833518858"><img src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" width="120" height="40"></a>
+
 **[Play](#play) · [Results](#results) · [What we learned](#what-we-learned) · [Quickstart](#quickstart) · [Layout](#layout) · [Rules](docs/RULES.md) · [Write-up](docs/WRITEUP.md)**
 
 <img src="docs/images/ios-plate3.jpg" width="230" alt="The iPhone app on plate III: a bank shot into Regulus at flow x8, past two dark nebulae" />
